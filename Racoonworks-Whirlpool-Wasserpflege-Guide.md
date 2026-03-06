@@ -53,14 +53,17 @@ Regelmäßiges Messen ist daher unerlässlich.
 Je nach Methode unterscheiden sich die optimalen Werte.
 
 **Chlor**
+
 0,5 – 2,0 mg/l
 
 
 **Aktivsauerstoff**
+
 7 – 10 mg/l
 
 
 **Brom**
+
 3 – 5 mg/l
 
 
@@ -80,6 +83,7 @@ Bei jeder Nutzung gelangen Stoffe ins Wasser:
 - Kosmetikreste
 - Sonnencreme
 - Textilfasern
+- Waschmittelreste
 
 Diese werden durch Desinfektion nicht entfernt, sondern nur behandelt.
 
